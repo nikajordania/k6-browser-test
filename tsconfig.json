@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "ESNext",
+    "target": "ESNext",
+    "allowJs": true,
+    "checkJs": false,
+    "strict": true,
+
+    "paths": {
+      "https://jslib.k6.io/k6-testing/0.6.0/index.js": [
+        "./types/k6-testing.d.ts"
+      ]
+    }
+  }
+}
